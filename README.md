@@ -58,7 +58,7 @@ A complete solution for automatically uploading DECENT espresso machine shot dat
 
 ### For Windows Users
 
-1. **Download the latest release** from the [Releases page](https://github.com/Sofronio/DecentEspressoPrintTheShot/releases)
+1. **Download the latest release** from the [Releases page](https://github.com/decentespresso/DecentEspressoPrintTheShot/releases)
 2. **Run the executable**: Double-click `PrintTheShot.exe`
 3. **Access the web interface**: Open `http://localhost:8000` in your browser
 4. **Configure your printer** through the web interface
@@ -66,7 +66,7 @@ A complete solution for automatically uploading DECENT espresso machine shot dat
 
 ### For macOS Users
 
-1. **Download the macOS version** from the [Releases page](https://github.com/Sofronio/DecentEspressoPrintTheShot/releases)
+1. **Download the macOS version** from the [Releases page](https://github.com/decentespresso/DecentEspressoPrintTheShot/releases)
 2. **Run the application**: Double-click `PrintTheShot.app`
 3. **Access the web interface**: Open `http://localhost:8000` in your browser
 4. **Configure your printer** through the web interface
@@ -74,7 +74,7 @@ A complete solution for automatically uploading DECENT espresso machine shot dat
 
 ### For Linux Users (Not built yet)
 
-1. **Download the Linux executable** from the [Releases page](https://github.com/Sofronio/DecentEspressoPrintTheShot/releases)
+1. **Download the Linux executable** from the [Releases page](https://github.com/decentespresso/DecentEspressoPrintTheShot/releases)
 2. **Make it executable**:
 ~~~
 chmod +x PrintTheShot
@@ -97,7 +97,7 @@ If you prefer to build from source or want to contribute:
 
 1. **Clone the repository**:
 ~~~
-git clone https://github.com/Sofronio/DecentEspressoPrintTheShot.git
+git clone https://github.com/decentespresso/DecentEspressoPrintTheShot.git
 cd DecentEspressoPrintTheShot
 cd scripts
 ~~~
@@ -167,7 +167,7 @@ pip install matplotlib pillow numpy flask
 
 ~~~
 # Clone the repository
-git clone https://github.com/Sofronio/DecentEspressoPrintTheShot.git
+git clone https://github.com/decentespresso/DecentEspressoPrintTheShot.git
 cd DecentEspressoPrintTheShot
 
 # Make server script executable
